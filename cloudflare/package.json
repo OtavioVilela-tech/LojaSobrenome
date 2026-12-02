@@ -1,0 +1,18 @@
+{
+  "name": "estoque-loja",
+  "version": "1.0.0",
+  "description": "Sistema web de controle de estoque para loja de roupas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev:cloudflare": "wrangler dev",
+    "deploy:cloudflare": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "wrangler": "^4.156.2"
+  }
+}
